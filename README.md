@@ -44,8 +44,8 @@ CC BY 4.0), the dataset the Finlatics brief calls `Banking_data.csv`. It has 45,
 | Target | `y`: did the client subscribe to a term deposit? |
 
 The data has no missing values, but uses the label `unknown` in several columns. It's kept as its own category
-because it carries information: `contact = unknown`, for example, marks the early period when the channel was not
-recorded. Every load is validated for schema, value domains and sanity rules (`data.py`).
+because it carries information: `contact = unknown`, for example, is concentrated in May and June, when the channel
+was not recorded. Every load is validated for schema, value domains and sanity rules (`data.py`).
 
 ## Approach
 
@@ -110,7 +110,8 @@ at finding subscribers.
 The most important features are the outcome of the previous campaign, the month, the contact channel and the day of
 the last contact. The full tables are in [`reports/results.md`](reports/results.md) and
 [`reports/metrics.json`](reports/metrics.json), and the narrative walkthrough is in
-[`notebooks/analysis.ipynb`](notebooks/analysis.ipynb).
+[`notebooks/analysis.ipynb`](notebooks/analysis.ipynb), and the full technical documentation (data dictionary,
+methodology, code reference) is in [`docs/DOCUMENTATION.md`](docs/DOCUMENTATION.md).
 
 ## Insights and recommendations
 
