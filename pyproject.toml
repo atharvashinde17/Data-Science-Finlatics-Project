@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bankmarketing"
+version = "1.0.0"
+description = "Predicting term-deposit subscriptions from bank telemarketing data (UCI Bank Marketing)"
+authors = [{ name = "Atharva Shinde" }]
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.2", "numpy>=1.26", "scikit-learn>=1.5", "matplotlib>=3.8", "seaborn>=0.13", "joblib>=1.3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "jupyter", "nbconvert", "ipykernel"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
