@@ -1,0 +1,186 @@
+{
+  "data": {
+    "rows": 45211,
+    "positive_rate": 0.117,
+    "train_rows": 36168,
+    "test_rows": 9043,
+    "quick_mode": false
+  },
+  "cross_validation": [
+    {
+      "model": "Gradient Boosting",
+      "cv_roc_auc": 0.7981,
+      "cv_roc_auc_std": 0.0031,
+      "cv_pr_auc": 0.446,
+      "cv_pr_auc_std": 0.0141,
+      "fit_seconds": 1.2186
+    },
+    {
+      "model": "Random Forest",
+      "cv_roc_auc": 0.7947,
+      "cv_roc_auc_std": 0.0044,
+      "cv_pr_auc": 0.4437,
+      "cv_pr_auc_std": 0.0152,
+      "fit_seconds": 3.4938
+    },
+    {
+      "model": "Logistic Regression",
+      "cv_roc_auc": 0.7665,
+      "cv_roc_auc_std": 0.0033,
+      "cv_pr_auc": 0.4023,
+      "cv_pr_auc_std": 0.0058,
+      "fit_seconds": 0.6475
+    }
+  ],
+  "gradient_boosting_params": {
+    "min_samples_leaf": 100,
+    "max_leaf_nodes": 15,
+    "max_iter": 200,
+    "learning_rate": 0.05,
+    "l2_regularization": 0.1
+  },
+  "best_model": "Gradient Boosting",
+  "test": {
+    "Logistic Regression": {
+      "roc_auc": 0.7724,
+      "pr_auc": 0.4123
+    },
+    "Random Forest": {
+      "roc_auc": 0.8064,
+      "pr_auc": 0.4565
+    },
+    "Gradient Boosting": {
+      "roc_auc": 0.8036,
+      "pr_auc": 0.4639
+    }
+  },
+  "best_model_test": {
+    "roc_auc": 0.8036,
+    "pr_auc": 0.4639,
+    "brier": 0.1592,
+    "threshold": 0.46,
+    "precision": 0.3086,
+    "recall": 0.6853,
+    "f1": 0.4256,
+    "confusion": {
+      "tn": 6361,
+      "fp": 1624,
+      "fn": 333,
+      "tp": 725
+    }
+  },
+  "business": {
+    "model_threshold": {
+      "calls": 2349,
+      "share_called": 0.2598,
+      "subscribers_reached": 725,
+      "share_of_subscribers_reached": 0.6853,
+      "profit": 24505.0
+    },
+    "call_everyone": {
+      "calls": 9043,
+      "share_called": 1.0,
+      "subscribers_reached": 1058,
+      "share_of_subscribers_reached": 1.0,
+      "profit": 7685.0
+    },
+    "gains": {
+      "top_10pct": {
+        "share_of_subscribers": 0.4499,
+        "lift": 4.4991
+      },
+      "top_20pct": {
+        "share_of_subscribers": 0.6248,
+        "lift": 3.1238
+      },
+      "top_30pct": {
+        "share_of_subscribers": 0.7183,
+        "lift": 2.3945
+      },
+      "top_50pct": {
+        "share_of_subscribers": 0.8365,
+        "lift": 1.673
+      }
+    },
+    "assumptions": {
+      "call_cost": 5.0,
+      "subscription_value": 50.0
+    }
+  },
+  "benchmark_with_duration": {
+    "roc_auc": 0.9323,
+    "pr_auc": 0.6252
+  },
+  "temporal_backtest": {
+    "roc_auc": 0.703,
+    "pr_auc": 0.5274,
+    "train_positive_rate": 0.0673,
+    "test_positive_rate": 0.3158
+  },
+  "permutation_importance": [
+    {
+      "feature": "poutcome",
+      "mean": 0.1463,
+      "std": 0.0028
+    },
+    {
+      "feature": "month",
+      "mean": 0.1033,
+      "std": 0.0029
+    },
+    {
+      "feature": "contact",
+      "mean": 0.0747,
+      "std": 0.0025
+    },
+    {
+      "feature": "day",
+      "mean": 0.0482,
+      "std": 0.0042
+    },
+    {
+      "feature": "pdays",
+      "mean": 0.0232,
+      "std": 0.0012
+    },
+    {
+      "feature": "housing",
+      "mean": 0.0177,
+      "std": 0.0027
+    },
+    {
+      "feature": "age",
+      "mean": 0.0083,
+      "std": 0.0017
+    },
+    {
+      "feature": "campaign",
+      "mean": 0.0076,
+      "std": 0.0019
+    },
+    {
+      "feature": "marital",
+      "mean": 0.0053,
+      "std": 0.0013
+    },
+    {
+      "feature": "balance",
+      "mean": 0.0028,
+      "std": 0.0028
+    }
+  ],
+  "figures": [
+    "01_target_balance.png",
+    "02_demographics.png",
+    "03_finances.png",
+    "04_campaign.png",
+    "05_subscription_rates.png",
+    "06_correlations.png",
+    "07_roc_pr_curves.png",
+    "08_gains_chart.png",
+    "09_calibration_confusion.png",
+    "10_duration_leakage.png",
+    "11_permutation_importance.png"
+  ],
+  "runtime_seconds": 91.5308
+}
