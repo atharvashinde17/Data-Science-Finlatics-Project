@@ -38,7 +38,7 @@ def run(data_path: Path = config.DATA_PATH, quick: bool = False, figures_dir: Pa
         df = df.sample(min(8000, len(df)), random_state=config.RANDOM_STATE).sort_index().reset_index(drop=True)
     log(f"data: {len(df):,} calls, {df[config.TARGET].mean():.1%} subscribed")
 
-    eda_summary = eda.run(df, figures_dir)
+    eda_summary = eda.run(df, figures_dir, reports_dir)
     log("EDA figures written")
 
     # ---- pre-call model selection (no `duration`) -------------------------------------------------------

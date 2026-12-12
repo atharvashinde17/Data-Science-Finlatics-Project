@@ -1,346 +1,346 @@
 {
   "descriptive": {
-    "rows": 8000,
+    "rows": 45211,
     "1_age": {
-      "mean": 41.0,
+      "mean": 40.9,
       "median": 39.0,
       "min": 18,
-      "max": 87,
-      "share_30_to_50": 67.8
+      "max": 95,
+      "share_30_to_50": 67.9
     },
     "2_job_share": {
-      "management": 21.35,
-      "blue-collar": 21.19,
-      "technician": 16.54,
-      "admin.": 11.56,
-      "services": 8.94,
-      "retired": 4.98,
-      "entrepreneur": 3.44,
-      "self-employed": 3.29,
-      "unemployed": 3.24,
-      "housemaid": 2.75,
-      "student": 2.1,
+      "blue-collar": 21.53,
+      "management": 20.92,
+      "technician": 16.8,
+      "admin.": 11.44,
+      "services": 9.19,
+      "retired": 5.01,
+      "self-employed": 3.49,
+      "entrepreneur": 3.29,
+      "unemployed": 2.88,
+      "housemaid": 2.74,
+      "student": 2.07,
       "unknown": 0.64
     },
     "3_marital_share": {
-      "married": 59.9,
-      "single": 28.39,
-      "divorced": 11.71
+      "married": 60.19,
+      "single": 28.29,
+      "divorced": 11.52
     },
     "4_education_share": {
-      "secondary": 50.02,
-      "tertiary": 30.49,
-      "primary": 15.38,
+      "secondary": 51.32,
+      "tertiary": 29.42,
+      "primary": 15.15,
       "unknown": 4.11
     },
     "5_default_share": {
-      "no": 98.49,
-      "yes": 1.51
+      "no": 98.2,
+      "yes": 1.8
     },
     "6_balance": {
-      "mean": 1368.8,
-      "median": 459.0,
-      "std": 2953.0,
-      "share_negative": 7.9,
-      "p99": 13620.380000000008
+      "mean": 1362.3,
+      "median": 448.0,
+      "std": 3044.8,
+      "share_negative": 8.3,
+      "p99": 13164.900000000001
     },
     "7_housing_loan_share": {
-      "yes": 54.81,
-      "no": 45.19
+      "yes": 55.58,
+      "no": 44.42
     },
     "8_personal_loan_share": {
-      "no": 84.35,
-      "yes": 15.65
+      "no": 83.98,
+      "yes": 16.02
     },
     "9_contact_share": {
-      "cellular": 64.61,
-      "unknown": 28.88,
-      "telephone": 6.51
+      "cellular": 64.77,
+      "unknown": 28.8,
+      "telephone": 6.43
     },
     "10_day_busiest": 20,
     "11_month_share": {
-      "jan": 3.02,
-      "feb": 5.88,
-      "mar": 1.15,
-      "apr": 6.5,
-      "may": 30.74,
-      "jun": 11.34,
-      "jul": 15.2,
-      "aug": 14.16,
-      "sep": 1.23,
-      "oct": 1.56,
-      "nov": 8.91,
-      "dec": 0.31
+      "jan": 3.1,
+      "feb": 5.86,
+      "mar": 1.06,
+      "apr": 6.49,
+      "may": 30.45,
+      "jun": 11.81,
+      "jul": 15.25,
+      "aug": 13.82,
+      "sep": 1.28,
+      "oct": 1.63,
+      "nov": 8.78,
+      "dec": 0.47
     },
     "12_duration_seconds": {
-      "mean": 264.1,
-      "median": 183.0,
-      "p95": 782.0499999999993
+      "mean": 258.2,
+      "median": 180.0,
+      "p95": 751.0
     },
     "13_campaign_contacts": {
-      "mean": 2.75,
+      "mean": 2.76,
       "median": 2.0,
-      "max": 55,
-      "share_over_5": 9.8
+      "max": 63,
+      "share_over_5": 9.6
     },
     "14_pdays": {
-      "share_never_contacted": 81.8,
-      "median_days_if_contacted": 195.0
+      "share_never_contacted": 81.7,
+      "median_days_if_contacted": 194.0
     },
     "15_previous_contacts": {
-      "share_zero": 81.8,
-      "max": 58
+      "share_zero": 81.7,
+      "max": 275
     },
     "16_poutcome_share": {
-      "unknown": 81.79,
-      "failure": 11.19,
-      "other": 3.74,
-      "success": 3.29
+      "unknown": 81.75,
+      "failure": 10.84,
+      "other": 4.07,
+      "success": 3.34
     },
     "17_target": {
-      "subscribed": 963,
-      "rate_percent": 12.04
+      "subscribed": 5289,
+      "rate_percent": 11.7
     }
   },
   "subscription_rates": {
     "month": {
       "apr": {
-        "rate": 16.7,
-        "n": 520
+        "rate": 19.7,
+        "n": 2932
       },
       "aug": {
-        "rate": 10.4,
-        "n": 1133
+        "rate": 11.0,
+        "n": 6247
       },
       "dec": {
-        "rate": 52.0,
-        "n": 25
+        "rate": 46.7,
+        "n": 214
       },
       "feb": {
-        "rate": 20.6,
-        "n": 470
+        "rate": 16.6,
+        "n": 2649
       },
       "jan": {
-        "rate": 11.2,
-        "n": 242
+        "rate": 10.1,
+        "n": 1403
       },
       "jul": {
-        "rate": 9.0,
-        "n": 1216
+        "rate": 9.1,
+        "n": 6895
       },
       "jun": {
-        "rate": 11.1,
-        "n": 907
+        "rate": 10.2,
+        "n": 5341
       },
       "mar": {
-        "rate": 52.2,
-        "n": 92
+        "rate": 52.0,
+        "n": 477
       },
       "may": {
-        "rate": 7.7,
-        "n": 2459
+        "rate": 6.7,
+        "n": 13766
       },
       "nov": {
-        "rate": 10.0,
-        "n": 713
+        "rate": 10.2,
+        "n": 3970
       },
       "oct": {
-        "rate": 45.6,
-        "n": 125
+        "rate": 43.8,
+        "n": 738
       },
       "sep": {
-        "rate": 44.9,
-        "n": 98
+        "rate": 46.5,
+        "n": 579
       }
     },
     "poutcome": {
       "failure": {
         "rate": 12.6,
-        "n": 895
+        "n": 4901
       },
       "other": {
-        "rate": 15.4,
-        "n": 299
+        "rate": 16.7,
+        "n": 1840
       },
       "success": {
-        "rate": 65.8,
-        "n": 263
+        "rate": 64.7,
+        "n": 1511
       },
       "unknown": {
-        "rate": 9.6,
-        "n": 6543
+        "rate": 9.2,
+        "n": 36959
       }
     },
     "contact": {
       "cellular": {
-        "rate": 15.1,
-        "n": 5169
+        "rate": 14.9,
+        "n": 29285
       },
       "telephone": {
-        "rate": 12.7,
-        "n": 521
+        "rate": 13.4,
+        "n": 2906
       },
       "unknown": {
-        "rate": 5.1,
-        "n": 2310
+        "rate": 4.1,
+        "n": 13020
       }
     },
     "job": {
       "admin.": {
-        "rate": 12.9,
-        "n": 925
+        "rate": 12.2,
+        "n": 5171
       },
       "blue-collar": {
-        "rate": 7.8,
-        "n": 1695
+        "rate": 7.3,
+        "n": 9732
       },
       "entrepreneur": {
-        "rate": 6.9,
-        "n": 275
+        "rate": 8.3,
+        "n": 1487
       },
       "housemaid": {
-        "rate": 5.9,
-        "n": 220
+        "rate": 8.8,
+        "n": 1240
       },
       "management": {
-        "rate": 14.4,
-        "n": 1708
+        "rate": 13.8,
+        "n": 9458
       },
       "retired": {
-        "rate": 24.9,
-        "n": 398
+        "rate": 22.8,
+        "n": 2264
       },
       "self-employed": {
-        "rate": 10.3,
-        "n": 263
+        "rate": 11.8,
+        "n": 1579
       },
       "services": {
-        "rate": 7.8,
-        "n": 715
+        "rate": 8.9,
+        "n": 4154
       },
       "student": {
-        "rate": 32.7,
-        "n": 168
+        "rate": 28.7,
+        "n": 938
       },
       "technician": {
-        "rate": 11.6,
-        "n": 1323
+        "rate": 11.1,
+        "n": 7597
       },
       "unemployed": {
-        "rate": 13.5,
-        "n": 259
+        "rate": 15.5,
+        "n": 1303
       },
       "unknown": {
-        "rate": 15.7,
-        "n": 51
+        "rate": 11.8,
+        "n": 288
       }
     },
     "age_band": {
       "<25": {
-        "rate": 27.6,
-        "n": 145
+        "rate": 25.6,
+        "n": 809
       },
       "25-34": {
-        "rate": 13.5,
-        "n": 2499
+        "rate": 12.5,
+        "n": 14204
       },
       "35-44": {
-        "rate": 9.0,
-        "n": 2597
+        "rate": 9.7,
+        "n": 14534
       },
       "45-54": {
-        "rate": 10.0,
-        "n": 1764
+        "rate": 9.3,
+        "n": 9958
       },
       "55-64": {
-        "rate": 14.2,
-        "n": 850
+        "rate": 13.1,
+        "n": 4896
       },
       "65+": {
-        "rate": 37.2,
-        "n": 145
+        "rate": 42.1,
+        "n": 810
       }
     },
     "balance_quartile": {
       "Q1 (lowest)": {
-        "rate": 7.9,
-        "n": 2003
+        "rate": 7.2,
+        "n": 11317
       },
       "Q2": {
-        "rate": 10.6,
-        "n": 1998
+        "rate": 10.9,
+        "n": 11291
       },
       "Q3": {
-        "rate": 12.7,
-        "n": 2000
+        "rate": 12.5,
+        "n": 11306
       },
       "Q4 (highest)": {
-        "rate": 17.1,
-        "n": 1999
+        "rate": 16.2,
+        "n": 11297
       }
     },
     "housing": {
       "no": {
-        "rate": 16.6,
-        "n": 3615
+        "rate": 16.7,
+        "n": 20081
       },
       "yes": {
-        "rate": 8.3,
-        "n": 4385
+        "rate": 7.7,
+        "n": 25130
       }
     },
     "loan": {
       "no": {
-        "rate": 13.0,
-        "n": 6748
+        "rate": 12.7,
+        "n": 37967
       },
       "yes": {
         "rate": 6.7,
-        "n": 1252
+        "n": 7244
       }
     },
     "education": {
       "primary": {
-        "rate": 8.5,
-        "n": 1230
+        "rate": 8.6,
+        "n": 6851
       },
       "secondary": {
-        "rate": 10.9,
-        "n": 4002
+        "rate": 10.6,
+        "n": 23202
       },
       "tertiary": {
-        "rate": 15.3,
-        "n": 2439
+        "rate": 15.0,
+        "n": 13301
       },
       "unknown": {
-        "rate": 15.8,
-        "n": 329
+        "rate": 13.6,
+        "n": 1857
       }
     },
     "calls_this_campaign": {
       "1": {
-        "rate": 15.4,
-        "n": 3101
+        "rate": 14.6,
+        "n": 17544
       },
       "2": {
         "rate": 11.2,
-        "n": 2208
+        "n": 12505
       },
       "3": {
-        "rate": 11.0,
-        "n": 969
+        "rate": 11.2,
+        "n": 5521
       },
       "4-5": {
-        "rate": 8.4,
-        "n": 942
+        "rate": 8.6,
+        "n": 5286
       },
       "6-10": {
-        "rate": 6.3,
-        "n": 568
+        "rate": 6.5,
+        "n": 3159
       },
       "11+": {
-        "rate": 6.6,
-        "n": 212
+        "rate": 3.9,
+        "n": 1196
       }
     }
   },

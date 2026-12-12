@@ -13,7 +13,7 @@
       "cv_roc_auc_std": 0.0031,
       "cv_pr_auc": 0.446,
       "cv_pr_auc_std": 0.0141,
-      "fit_seconds": 1.2186
+      "fit_seconds": 1.083
     },
     {
       "model": "Random Forest",
@@ -21,7 +21,7 @@
       "cv_roc_auc_std": 0.0044,
       "cv_pr_auc": 0.4437,
       "cv_pr_auc_std": 0.0152,
-      "fit_seconds": 3.4938
+      "fit_seconds": 3.0883
     },
     {
       "model": "Logistic Regression",
@@ -29,7 +29,7 @@
       "cv_roc_auc_std": 0.0033,
       "cv_pr_auc": 0.4023,
       "cv_pr_auc_std": 0.0058,
-      "fit_seconds": 0.6475
+      "fit_seconds": 0.2947
     }
   ],
   "gradient_boosting_params": {
@@ -182,5 +182,5 @@
     "10_duration_leakage.png",
     "11_permutation_importance.png"
   ],
-  "runtime_seconds": 91.5308
+  "runtime_seconds": 84.0895
 }

@@ -96,11 +96,16 @@ def test_gains_and_profit_math():
 
 def test_quick_pipeline_end_to_end(tmp_path):
     from bankmarketing.pipeline import run
+    real_summary = config.REPORTS_DIR / "eda_summary.json"
+    before = real_summary.read_bytes() if real_summary.exists() else None
     r = run(quick=True, figures_dir=tmp_path / "fig", reports_dir=tmp_path / "rep", models_dir=tmp_path / "mod",
             log=lambda *_: None)
     assert r["best_model_test"]["roc_auc"] > 0.7
     assert len(list((tmp_path / "fig").glob("*.png"))) == 11
     assert json.loads((tmp_path / "rep" / "metrics.json").read_text())["data"]["quick_mode"] is True
+    assert (tmp_path / "rep" / "eda_summary.json").exists()
+    # the test run must never overwrite the real reports
+    assert (real_summary.read_bytes() if real_summary.exists() else None) == before
 
     from bankmarketing.predict import score
     import joblib

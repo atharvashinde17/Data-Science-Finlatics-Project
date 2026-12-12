@@ -81,7 +81,7 @@ def subscription_rates(df: pd.DataFrame) -> dict:
     return out
 
 
-def run(df: pd.DataFrame, outdir: Path = config.FIGURES_DIR) -> dict:
+def run(df: pd.DataFrame, outdir: Path = config.FIGURES_DIR, reports_dir: Path = config.REPORTS_DIR) -> dict:
     sns.set_theme(style="whitegrid", font_scale=0.95)
     answers = descriptive_answers(df)
     rates = subscription_rates(df)
@@ -175,8 +175,8 @@ def run(df: pd.DataFrame, outdir: Path = config.FIGURES_DIR) -> dict:
     figures.append(_save(fig, outdir, "06_correlations.png"))
 
     summary = {"descriptive": answers, "subscription_rates": rates, "figures": figures}
-    config.REPORTS_DIR.mkdir(parents=True, exist_ok=True)
-    (config.REPORTS_DIR / "eda_summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    reports_dir.mkdir(parents=True, exist_ok=True)
+    (reports_dir / "eda_summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
     return summary
 
 
